@@ -13,5 +13,5 @@ It is possible to install HomeBridge on a different device than the UniPi, howev
 * Other HomeBridge plugins might have different system requirements, and cause conflicts
 * It will require you to open-up the Evok API on the UniPi to interfaces other than the localhost interface, which may well cause security issues if you're network is ever breached.
 
-## On device - **recommended**
+### On device - **recommended**
 The recommended installation is to run the plugin - and therefore homebridge - on the UniPi device.
